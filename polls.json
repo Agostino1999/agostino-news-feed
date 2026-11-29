@@ -1,31 +1,118 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-11-29T13:33:01.618621+00:00",
-  "checkedAt": "2026-11-29T13:33:01.618621+00:00",
+  "updatedAt": "2026-11-29T15:37:35.842551+00:00",
+  "checkedAt": "2026-11-29T15:37:35.842551+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-11-29T13:33:01.618621+00:00"
+      "checkedAt": "2026-11-29T15:37:35.842551+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-11-29T13:33:01.618621+00:00"
+      "checkedAt": "2026-11-29T15:37:35.842551+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 154,
-      "checkedAt": "2026-11-29T13:33:01.618621+00:00"
+      "count": 155,
+      "checkedAt": "2026-11-29T15:37:35.842551+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
+    {
+      "pollster": "Only Numbers",
+      "date": "2026-11-26",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-11-25",
+      "fieldworkEnd": "2026-11-26",
+      "fieldworkLabel": "25– 26 Nov",
+      "sampleSize": 800,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.liberoquotidiano.it/news/politica/il-sondaggio-ghilseri-chi-sale-e-chi-scende-ce-una-sorpresa-clamorosa/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.8
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.5
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.3
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.7
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.6
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.4
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 6.3
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 3.9,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.1,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.4,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.2
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.0
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 0.8
+        }
+      ],
+      "id": "8f82f5b049adac41ff85"
+    },
     {
       "pollster": "Istituto Piepoli",
       "date": "2026-11-25",
