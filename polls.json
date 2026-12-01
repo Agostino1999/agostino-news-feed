@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-01T10:01:11.902742+00:00",
-  "checkedAt": "2026-12-01T10:01:11.902742+00:00",
+  "updatedAt": "2026-12-01T10:54:08.401764+00:00",
+  "checkedAt": "2026-12-01T10:54:08.401764+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-01T10:01:11.902742+00:00"
+      "checkedAt": "2026-12-01T10:54:08.401764+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-01T10:01:11.902742+00:00"
+      "checkedAt": "2026-12-01T10:54:08.401764+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
       "count": 153,
-      "checkedAt": "2026-12-01T10:01:11.902742+00:00"
+      "checkedAt": "2026-12-01T10:54:08.401764+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -32,14 +32,14 @@
       "dateType": "fieldwork",
       "fieldworkStart": "2026-11-25",
       "fieldworkEnd": "2026-11-30",
-      "fieldworkLabel": "25– 30 Nov",
       "sampleSize": 1200,
-      "publishedAt": null,
+      "publishedAt": "2026-11-30",
+      "method": "CATI-CAMI-CAWI",
       "source": {
-        "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://tg.la7.it/sondaggi/sondaggio-politico-30-novembre-voto-30-11-2026-266694",
-        "kind": "index",
-        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+        "name": "SWG · PDF originale",
+        "url": "https://www.swg.it/pa/attachment/6b0e9a9e064f7/Radar_Radar SWG, 23 - 29 novembre 2026.pdf",
+        "kind": "primary",
+        "indexUrl": "https://www.swg.it/osservatorio"
       },
       "results": [
         {
@@ -78,22 +78,22 @@
           "value": 5.7
         },
         {
-          "party": "altri",
-          "name": "Altri partiti",
-          "value": 4.3,
-          "basis": "wiki:altri"
+          "party": "azione",
+          "name": "Il Centro - Azione",
+          "value": 3.2,
+          "basis": "il centro - azione"
         },
         {
-          "party": "azione",
-          "name": "Azione",
-          "value": 3.2,
-          "basis": "wiki:azione"
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 2.3,
+          "basis": "swg-chart:altri"
         },
         {
           "party": "iv",
-          "name": "Italia Viva / Casa Riformista",
+          "name": "Italia Viva - Casa Riformista",
           "value": 2.3,
-          "basis": "wiki:iv"
+          "basis": "italia viva - casa riformista"
         },
         {
           "party": "europa",
@@ -104,6 +104,16 @@
           "party": "nm",
           "name": "Noi Moderati",
           "value": 1.2
+        },
+        {
+          "party": "altri-csx",
+          "name": "Altri centrosinistra",
+          "value": 1.0
+        },
+        {
+          "party": "psi",
+          "name": "Avanti / PSI",
+          "value": 1.0
         },
         {
           "party": "scn",
