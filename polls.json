@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-02T09:33:06.995709+00:00",
-  "checkedAt": "2026-12-02T09:33:06.995709+00:00",
+  "updatedAt": "2026-12-02T10:48:56.150602+00:00",
+  "checkedAt": "2026-12-02T10:48:56.150602+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-02T09:33:06.995709+00:00"
+      "checkedAt": "2026-12-02T10:48:56.150602+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-02T09:33:06.995709+00:00"
+      "checkedAt": "2026-12-02T10:48:56.150602+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 155,
-      "checkedAt": "2026-12-02T09:33:06.995709+00:00"
+      "count": 156,
+      "checkedAt": "2026-12-02T10:48:56.150602+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -301,6 +301,83 @@
         }
       ],
       "id": "68638c8a7640a18a95f3"
+    },
+    {
+      "pollster": "Quorum",
+      "date": "2026-11-30",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-11-27",
+      "fieldworkEnd": "2026-11-30",
+      "fieldworkLabel": "27– 30 Nov",
+      "sampleSize": 1610,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://tg24.sky.it/politica/2026/12/02/sondaggio-primarie-centrosinistra-schlein-conte#18",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.4
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.7
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 13.4
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.1
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 6.9,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.3
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.2
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 4.7
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.6,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.4,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.3
+        }
+      ],
+      "id": "01f701406742558fdcb8"
     },
     {
       "pollster": "Only Numbers",
