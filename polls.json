@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-03T15:03:37.016023+00:00",
-  "checkedAt": "2026-12-03T15:03:37.016023+00:00",
+  "updatedAt": "2026-12-03T17:08:03.266453+00:00",
+  "checkedAt": "2026-12-03T17:08:03.266453+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-03T15:03:37.016023+00:00"
+      "checkedAt": "2026-12-03T17:08:03.266453+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-03T15:03:37.016023+00:00"
+      "checkedAt": "2026-12-03T17:08:03.266453+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 154,
-      "checkedAt": "2026-12-03T15:03:37.016023+00:00"
+      "count": 155,
+      "checkedAt": "2026-12-03T17:08:03.266453+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -204,6 +204,98 @@
         }
       ],
       "id": "b3fcdfb0d819695a1312"
+    },
+    {
+      "pollster": "EMG",
+      "date": "2026-12-01",
+      "dateType": "fieldwork",
+      "fieldworkStart": null,
+      "fieldworkEnd": "2026-12-01",
+      "fieldworkLabel": "30 Nov – 1 Dec",
+      "sampleSize": 1000,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.lastampa.it/politica/2026/12/03/news/sondaggio_emg_centrodestra_centrosinistra-15816545/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 26.4
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.3
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.3
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.7
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 6.8
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.7
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 5.3
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 4.1,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.8,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.8
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 1.4
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.2
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.2
+        }
+      ],
+      "id": "fd1453ee57c5326504d1"
     },
     {
       "pollster": "SWG",
