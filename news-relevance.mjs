@@ -1,9 +1,10 @@
 // Deliberately self-contained: the dashboard embeds this same rule for local caches.
 export function isOffTopicEditorialContent(article) {
   if (!article || !article.title) return true;
-  const title = String(article.title).replace(/<[^>]*>/g, " ")
+  const normalizeText = value => String(value).replace(/<[^>]*>/g, " ")
     .toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, " ").trim();
+  const title = normalizeText(article.title);
   // Service listings are not news, even when a film title contains a news keyword.
   // Keep reports about television and political interviews eligible below.
   const tvListing = /\bprogrammi tv e palinsest[oi]\b|\bpalinsest[oi] e programmi tv\b/.test(title)
@@ -70,6 +71,14 @@ export function isOffTopicEditorialContent(article) {
 
   // Admission requires an actual subject in the headline. A recent timestamp,
   // a feed's category or unrelated summary text never establish relevance.
+  // For housing headlines, the summary can confirm a concrete public decision.
+  const housingHeadline = /\b(?:cas[ae]|alloggio?|edilizia)\b/.test(title);
+  const housingContext = housingHeadline ? normalizeText(title + " " + (article.summary || "")) : "";
+  const housingInstitution = /\b(?:giunt[ae]|comun[ei]|sindac[oa]|region[ei]|prefettur[ae]|minister[oi])\b/;
+  const housingDecision = /\b(?:rinnov|approv|firm|prorog|revoc|assegn|finanzi|deliber|adott)\w*/;
+  const housingPolicy = /\b(?:cas[ae] (?:popolar[ei]|comunal[ei]|rifugio)|alloggi (?:pubblici|comunali|popolari|sociali)|edilizia (?:pubblica|residenziale|popolare)|convenzion[ei]\b.{0,80}\b(?:struttur[ae] (?:pubblic[ae]|di accoglienza)|immobil[ei] (?:pubblic[oi]|comunal[ei])))\b/;
+  const publicHousing = housingInstitution.test(housingContext) && housingDecision.test(housingContext)
+    && housingPolicy.test(housingContext);
   const politics = /\b(meloni|tajani|piantedosi|crosetto|nordio|schlein|conte\b|vannacci|zaia|fedriga|giulia bongiorno|palazzo chigi|camera dei deputati|consiglio dei ministri|governo|parlament|senato|europarlament|eurodeputat|elezion|referendum|partit[oi]|coalizion|centrodestra|centrosinistra|campo largo|forza italia|fratelli d italia|movimento 5 stelle|m5s|partito democratico|consiglio comunale|ministro|ministra|ministero|pd\b|salis|de luca|progetto civico italia|agora per l italia)\w*/.test(title);
   const immigration = /\b(migrant|immigra|profugh|rifugiat|sbarch|rimpatr|espuls|cpr|lampedusa|barcon|ius soli|ius scholae|permesso di soggiorno|cittadinanza italiana|accoglienza migranti|pakistan|islamofob|islamism)\w*/.test(title);
   const publicAffairs = /\b(codice della strada|ponte sullo stretto|anas\b|ferrovi|trasport|autostrad|aeroport|monopattini|semafori|sicurezza stradale|caos nei cieli|voli|treni\b|treno\b|eurocity|metropolitan|mobilita|infrastruttur|statale|piano casa|emergenza affitti|alloggi|affitti|caregiver|non autosufficien|disabil|sanita|malasanita|vaccin|epidemi|poverta|povert|inflazion|carovita|occupazion|disoccupazion|stipendi|salari|welfare|pnrr|riforma pac|dimission|si dimette|si e dimesso|credito per le spese|qualita della vita|famiglie svantaggiate|nuovo rapporto sulla scuola|scuole occupate|protest|manifestazion|solidarieta|centri di assistenza|irpef|patrimoniale|truff|droga|ladri|ladro|armi|estorsion|furti|furto|risse|rissa|baby gang|babygang|criminalita|degrado|denunc|licenza sospesa|multa|narcosub|minorenne partorisce|neonata trovata senza vita|sentenza|controinterrogatorio|colpi d arma|sparo|spari|agguato|feriti|gravissimo|machete)\w*/.test(title);
@@ -81,5 +90,5 @@ export function isOffTopicEditorialContent(article) {
   const nationalSport = /\b(juventus|juve|bianconer|calciomercato|spalletti|continassa|amorim|leao|pagelle italia|belgio italia|ancelotti|serie a|champions league|europa league|conference league|nations league|euro 20\d\d|mondiali|olimpiad|paralimpiad|formula 1|formula uno|motogp|gran premio|atp|wta|wimbledon|roland garros|us open|coppa davis|sinner|alcaraz|djokovic|musetti|berrettini|sabalenka|verstappen|leclerc|hamilton|antonelli|figc|uefa|fifa|nazionale|azzurri|azzurro|donnarumma|heysel)\w*/.test(title)
     || /\b(milan|inter|napoli|atalanta|roma|lazio|fiorentina|bologna|torino|como|palermo)\b/.test(title) && /\b(portier|attaccant|difensor|centrocampist|maignan|zaccagni|frattesi|tavares|allenator|calciator|spalletti|derby|mercato|trattativ|trasferisc|ufficiale|rosanero|affare|accordo|club|prestito|riscatto|acquist|cession|infortun|assalto|obiettivo|recuper|campionat|serie a|scudetto|champions)\w*/.test(title);
   const emergency = /\b(maltempo|allerta|bombe d acqua|allagament|fran[ae]|evacuat|dispers|incidente|muore|morto|morta|morti|decedut)\w*/.test(title);
-  return !(publicNews || politics || immigration || publicAffairs || foreign || humanStory || nationalSport || emergency);
+  return !(publicNews || politics || immigration || publicAffairs || publicHousing || foreign || humanStory || nationalSport || emergency);
 }

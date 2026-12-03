@@ -218,3 +218,17 @@ test('il controllo dopo gli arricchimenti applica anche le esclusioni delle font
   assert.equal(data.editorialRelevance.version,'focused-news-v2');
 });
 
+test('la raccolta conserva le decisioni pubbliche sugli alloggi spiegate nel sommario', () => {
+  const renewal = article('Le priorità di Bologna: case ai trans', {
+    source: 'La Verità',
+    link: 'https://www.laverita.info/sinistra-a-pezzi/casa-rifugio-lucy-salani-bologna-scontro-alloggi',
+    summary: 'La giunta felsinea rinnova la convenzione per una struttura pubblica di accoglienza.'
+  });
+  const unrelated = article('Case a Bologna, le foto degli interni', {
+    summary: 'Il Comune ha approvato una convenzione per la gestione dei parcheggi.'
+  });
+  const unrelatedHeadline = article('Una storia personale', { summary: renewal.summary });
+  assert.equal(isOffTopicEditorialContent(renewal), false);
+  assert.deepEqual(selectEditorialNews([unrelated, unrelatedHeadline, renewal], { now })
+    .map(item => item.link), [renewal.link]);
+});

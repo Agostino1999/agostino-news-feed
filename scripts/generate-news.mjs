@@ -128,6 +128,11 @@ const DIRECT_FEEDS = [
     source: "il manifesto",
     category: "Cronaca",
     url: "https://ilmanifesto.it/feed/?paged=2"
+  },
+  {
+    source: "La Verità",
+    category: "Cronaca",
+    url: "https://www.laverita.info/feed"
   }
 ];
 
