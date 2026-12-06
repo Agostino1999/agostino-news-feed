@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-06T11:32:42.910794+00:00",
-  "checkedAt": "2026-12-06T11:32:42.910794+00:00",
+  "updatedAt": "2026-12-06T13:27:49.585738+00:00",
+  "checkedAt": "2026-12-06T13:27:49.585738+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-06T11:32:42.910794+00:00"
+      "checkedAt": "2026-12-06T13:27:49.585738+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-06T11:32:42.910794+00:00"
+      "checkedAt": "2026-12-06T13:27:49.585738+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 153,
-      "checkedAt": "2026-12-06T11:32:42.910794+00:00"
+      "count": 154,
+      "checkedAt": "2026-12-06T13:27:49.585738+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -196,6 +196,98 @@
       "id": "d9eedf49210e09bf79b4"
     },
     {
+      "pollster": "Lab21",
+      "date": "2026-12-01",
+      "dateType": "fieldwork",
+      "fieldworkStart": null,
+      "fieldworkEnd": "2026-12-01",
+      "fieldworkLabel": "25 Nov – 1 Dec",
+      "sampleSize": 1011,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://sondaggibidimedia.com/sondaggio-lab21-2-dicembre-2026/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 28.1
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 19.7
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 13.4
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.5
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 6.4
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.0
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 6.0
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 4.2,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 2.4,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.4,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.5
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.2
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.1
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 1.1
+        }
+      ],
+      "id": "dec0300453acd6a6fc84"
+    },
+    {
       "pollster": "Istituto Piepoli",
       "date": "2026-12-01",
       "dateType": "fieldwork",
@@ -206,7 +298,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://uploads.disquscdn.com/images/b4121f4fb847081746a5112960b89dc6092ebe71b7109f46bffbbf0b4fcccd36.jpg",
+        "url": "https://sondaggibidimedia.com/sondaggio-piepoli-1-dicembre-2026/",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
