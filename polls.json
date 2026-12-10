@@ -1,31 +1,123 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-10T18:38:10.453728+00:00",
-  "checkedAt": "2026-12-10T18:38:10.453728+00:00",
+  "updatedAt": "2026-12-10T20:42:57.973182+00:00",
+  "checkedAt": "2026-12-10T20:42:57.973182+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-10T18:38:10.453728+00:00"
+      "checkedAt": "2026-12-10T20:42:57.973182+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-10T18:38:10.453728+00:00"
+      "checkedAt": "2026-12-10T20:42:57.973182+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 153,
-      "checkedAt": "2026-12-10T18:38:10.453728+00:00"
+      "count": 154,
+      "checkedAt": "2026-12-10T20:42:57.973182+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
+    {
+      "pollster": "BiDiMedia",
+      "date": "2026-12-09",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-07",
+      "fieldworkEnd": "2026-12-09",
+      "fieldworkLabel": "7– 9 Dec",
+      "sampleSize": 1000,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://sondaggibidimedia.com/sondaggio-bidimedia-dicembre26-atlante-voto-1012/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 26.8
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.2
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.3
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 7.1,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.0
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.2
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.0
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.4
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 1.8,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.4
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.1
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.0
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 0.7
+        }
+      ],
+      "id": "33a4b005d1c5806ac723"
+    },
     {
       "pollster": "Lab21",
       "date": "2026-12-08",
