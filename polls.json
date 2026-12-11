@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-11T12:03:18.740248+00:00",
-  "checkedAt": "2026-12-11T12:03:18.740248+00:00",
+  "updatedAt": "2026-12-11T14:03:28.250458+00:00",
+  "checkedAt": "2026-12-11T14:03:28.250458+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-11T12:03:18.740248+00:00"
+      "checkedAt": "2026-12-11T14:03:28.250458+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-11T12:03:18.740248+00:00"
+      "checkedAt": "2026-12-11T14:03:28.250458+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 154,
-      "checkedAt": "2026-12-11T12:03:18.740248+00:00"
+      "count": 155,
+      "checkedAt": "2026-12-11T14:03:28.250458+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
     {
       "pollster": "Only Numbers",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "dateType": "fieldwork",
       "fieldworkStart": null,
-      "fieldworkEnd": "2026-12-09",
-      "fieldworkLabel": "9 Dec",
+      "fieldworkEnd": "2026-12-10",
+      "fieldworkLabel": "10 Dec",
       "sampleSize": 1000,
       "publishedAt": null,
       "source": {
@@ -111,7 +111,99 @@
           "value": 0.8
         }
       ],
-      "id": "77bb08381d1becc313ca"
+      "id": "d5ad1d133a0aa9148a61"
+    },
+    {
+      "pollster": "Istituto Piepoli",
+      "date": "2026-12-10",
+      "dateType": "fieldwork",
+      "fieldworkStart": null,
+      "fieldworkEnd": "2026-12-10",
+      "fieldworkLabel": "10 Dec",
+      "sampleSize": 500,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://uploads.disquscdn.com/images/5a6e6aaf2c2028e071225b5f98b494b40ef6c38f82cc15553914556adea59de3.jpg",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 28.0
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.5
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.5
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.5
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.5
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.5
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.0
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 3.3,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.5,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.7
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 1.5
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.5
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.0
+        }
+      ],
+      "id": "e30b3a18d53af573e48a"
     },
     {
       "pollster": "BiDiMedia",
@@ -124,7 +216,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://sondaggibidimedia.com/sondaggio-bidimedia-dicembre26-atlante-voto-1012/",
+        "url": "https://sondaggibidimedia.it/2026/12/11/sondaggio-bidimedia-10-dicembre-2026_parte1/",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
