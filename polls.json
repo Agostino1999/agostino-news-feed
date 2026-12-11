@@ -1,31 +1,118 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-10T22:47:51.922595+00:00",
-  "checkedAt": "2026-12-10T22:47:51.922595+00:00",
+  "updatedAt": "2026-12-11T00:56:26.723275+00:00",
+  "checkedAt": "2026-12-11T00:56:26.723275+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-10T22:47:51.922595+00:00"
+      "checkedAt": "2026-12-11T00:56:26.723275+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-10T22:47:51.922595+00:00"
+      "checkedAt": "2026-12-11T00:56:26.723275+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
       "count": 154,
-      "checkedAt": "2026-12-10T22:47:51.922595+00:00"
+      "checkedAt": "2026-12-11T00:56:26.723275+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
+    {
+      "pollster": "Only Numbers",
+      "date": "2026-12-10",
+      "dateType": "fieldwork",
+      "fieldworkStart": null,
+      "fieldworkEnd": "2026-12-10",
+      "fieldworkLabel": "10 Dec",
+      "sampleSize": 1000,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.adnkronos.com/politica/elezioni-sondaggio-campo-largo-centrodestra_17y5v6tdLmGY13LAxndNuk",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.4
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.3
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.6
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.2
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.5
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.2
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 6.2
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 5.1,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.4,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.2
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.1
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 0.8
+        }
+      ],
+      "id": "d5ad1d133a0aa9148a61"
+    },
     {
       "pollster": "BiDiMedia",
       "date": "2026-12-09",
