@@ -73,6 +73,7 @@ const QUERIES = [
   ["Calciomercato", "calciomercato when:1h"],
   ["Calciomercato", "calciomercato acquisti cessioni prestiti trattative when:1d"],
   ["Sport", "calcio Serie A when:1h"],
+  ["Sport", '(Italia OR azzurri OR azzurre OR azzurrini OR azzurrine) (mondiali OR mondiale OR "campione del mondo" OR "campioni del mondo") when:2h'],
   ["Sport", "tennis Formula 1 MotoGP when:1d"],
   ["Sport", "atletica nuoto basket volley ciclismo when:1d"]
 ];
