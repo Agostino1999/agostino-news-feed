@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-15T13:27:51.702004+00:00",
-  "checkedAt": "2026-12-15T13:27:51.702004+00:00",
+  "updatedAt": "2026-12-15T15:27:59.556094+00:00",
+  "checkedAt": "2026-12-15T15:27:59.556094+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-15T13:27:51.702004+00:00"
+      "checkedAt": "2026-12-15T15:27:59.556094+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T13:27:51.702004+00:00"
+      "checkedAt": "2026-12-15T15:27:59.556094+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 154,
-      "checkedAt": "2026-12-15T13:27:51.702004+00:00"
+      "count": 155,
+      "checkedAt": "2026-12-15T15:27:59.556094+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -659,6 +659,93 @@
         }
       ],
       "id": "e376af4d9f6383027f25"
+    },
+    {
+      "pollster": "Tecnè",
+      "date": "2026-12-07",
+      "dateType": "fieldwork",
+      "fieldworkStart": null,
+      "fieldworkEnd": "2026-12-07",
+      "fieldworkLabel": "26 Nov – 7 Dec",
+      "sampleSize": 3001,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.ilroma.net/news/politica/868217/sondaggio-di-tecne-centrodestra-e-campo-largo-testa-a-testa.html",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 28.3
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.3
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.8
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 8.0
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.1
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.9
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.6
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 4.8,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.0,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.2
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.0
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.0
+        }
+      ],
+      "id": "c2f60b52d5c7665a92a3"
     },
     {
       "pollster": "Termometro Politico",
