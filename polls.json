@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-15T15:27:59.556094+00:00",
-  "checkedAt": "2026-12-15T15:27:59.556094+00:00",
+  "updatedAt": "2026-12-15T17:28:09.920738+00:00",
+  "checkedAt": "2026-12-15T17:28:09.920738+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-15T15:27:59.556094+00:00"
+      "checkedAt": "2026-12-15T17:28:09.920738+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-15T15:27:59.556094+00:00"
+      "checkedAt": "2026-12-15T17:28:09.920738+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 155,
-      "checkedAt": "2026-12-15T15:27:59.556094+00:00"
+      "count": 156,
+      "checkedAt": "2026-12-15T17:28:09.920738+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -211,7 +211,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://uploads.disquscdn.com/images/5a6e6aaf2c2028e071225b5f98b494b40ef6c38f82cc15553914556adea59de3.jpg",
+        "url": "https://sondaggibidimedia.com/sondaggio-piepoli-11-dicembre-2026/",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
@@ -1551,7 +1551,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://uploads.disquscdn.com/images/5a6e6aaf2c2028e071225b5f98b494b40ef6c38f82cc15553914556adea59de3.jpg",
+        "url": "https://sondaggibidimedia.com/sondaggio-piepoli-1-dicembre-2026/",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
@@ -1559,32 +1559,32 @@
         {
           "party": "fdi",
           "name": "Fratelli d’Italia",
-          "value": 28.0
+          "value": 28.5
         },
         {
           "party": "pd",
           "name": "Partito Democratico",
-          "value": 20.5
+          "value": 20.0
         },
         {
           "party": "m5s",
           "name": "Movimento 5 Stelle",
-          "value": 12.5
+          "value": 13.0
         },
         {
           "party": "fi",
           "name": "Forza Italia",
-          "value": 7.5
+          "value": 7.0
         },
         {
           "party": "avs",
           "name": "Alleanza Verdi e Sinistra",
-          "value": 6.5
+          "value": 6.0
         },
         {
           "party": "fn",
           "name": "Futuro Nazionale",
-          "value": 5.5
+          "value": 6.0
         },
         {
           "party": "lega",
@@ -1594,13 +1594,13 @@
         {
           "party": "altri",
           "name": "Altri partiti",
-          "value": 3.3,
+          "value": 3.5,
           "basis": "wiki:altri"
         },
         {
           "party": "azione",
           "name": "Azione",
-          "value": 3.0,
+          "value": 2.5,
           "basis": "wiki:azione"
         },
         {
@@ -1610,9 +1610,14 @@
           "basis": "wiki:iv"
         },
         {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.5
+        },
+        {
           "party": "nm",
           "name": "Noi Moderati",
-          "value": 1.7
+          "value": 1.5
         },
         {
           "party": "pld",
@@ -1623,11 +1628,6 @@
           "party": "scn",
           "name": "Sud Chiama Nord",
           "value": 1.5
-        },
-        {
-          "party": "europa",
-          "name": "+Europa",
-          "value": 1.0
         }
       ],
       "id": "e31b11b990a62c9aac59"
@@ -8445,102 +8445,6 @@
       "id": "7e6070cefd18141d1492"
     },
     {
-      "pollster": "Istituto Piepoli",
-      "date": "2026-09-22",
-      "dateType": "deposit",
-      "depositedAt": "2026-09-22",
-      "fieldworkStart": null,
-      "fieldworkEnd": null,
-      "sampleSize": null,
-      "publishedAt": null,
-      "title": "Intenzioni di voto (settimana del 14 settembre 2026)",
-      "commissioner": "Istituto Piepoli",
-      "source": {
-        "name": "Archivio del registro ufficiale · ruggsea / onData (CC BY 4.0)",
-        "url": "https://www.sondaggipoliticoelettorali.it/ListaSondaggi.aspx",
-        "kind": "archive",
-        "indexUrl": "https://github.com/ruggsea/llm_italian_poll_scraper"
-      },
-      "results": [
-        {
-          "party": "fdi",
-          "name": "Fratelli d’Italia",
-          "value": 27.5
-        },
-        {
-          "party": "pd",
-          "name": "Partito Democratico",
-          "value": 20.0
-        },
-        {
-          "party": "m5s",
-          "name": "Movimento 5 Stelle",
-          "value": 12.0
-        },
-        {
-          "party": "fn",
-          "name": "Futuro Nazionale",
-          "value": 8.0
-        },
-        {
-          "party": "avs",
-          "name": "Alleanza Verdi e Sinistra",
-          "value": 7.5
-        },
-        {
-          "party": "fi",
-          "name": "Forza Italia",
-          "value": 7.5
-        },
-        {
-          "party": "lega",
-          "name": "Lega",
-          "value": 5.5
-        },
-        {
-          "party": "azione",
-          "name": "Azione",
-          "value": 3.0
-        },
-        {
-          "party": "iv",
-          "name": "Italia Viva / Casa Riformista",
-          "value": 2.0
-        },
-        {
-          "party": "europa",
-          "name": "+Europa",
-          "value": 1.5
-        },
-        {
-          "party": "nm",
-          "name": "Noi Moderati",
-          "value": 1.5
-        },
-        {
-          "party": "pld",
-          "name": "Partito Liberaldemocratico",
-          "value": 1.5
-        },
-        {
-          "party": "scn",
-          "name": "Sud Chiama Nord",
-          "value": 1.5
-        },
-        {
-          "party": "altri",
-          "name": "Altri partiti",
-          "value": 1.0
-        },
-        {
-          "party": "ora",
-          "name": "Ora!",
-          "value": 0.5
-        }
-      ],
-      "id": "924b17a349d71a3eebfe"
-    },
-    {
       "pollster": "SWG",
       "date": "2026-09-21",
       "dateType": "fieldwork",
@@ -9197,6 +9101,93 @@
       "id": "9fb4887a00766b778830"
     },
     {
+      "pollster": "Istituto Piepoli",
+      "date": "2026-09-14",
+      "dateType": "fieldwork",
+      "fieldworkStart": null,
+      "fieldworkEnd": "2026-09-14",
+      "fieldworkLabel": "14 Sep",
+      "sampleSize": 357,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.pollingforecast.com/it/polls/301369",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.5
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.0
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.0
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 8.0
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 7.5
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.5
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.5
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.0,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 1.5,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.5
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.5
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 1.5
+        }
+      ],
+      "id": "456fb60a8a7177217c52"
+    },
+    {
       "pollster": "Winpoll",
       "date": "2026-09-10",
       "dateType": "fieldwork",
@@ -9612,7 +9603,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://politpro.eu/it/italia/istituti/emg",
+        "url": "https://politpro.eu/en/italy/opinion-polls/emg-2026-09-08/parliamentary-election",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
