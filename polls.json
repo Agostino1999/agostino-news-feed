@@ -1,31 +1,103 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-16T14:13:16.665313+00:00",
-  "checkedAt": "2026-12-16T14:13:16.665313+00:00",
+  "updatedAt": "2026-12-16T16:18:02.356561+00:00",
+  "checkedAt": "2026-12-16T16:18:02.356561+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-16T14:13:16.665313+00:00"
+      "checkedAt": "2026-12-16T16:18:02.356561+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T14:13:16.665313+00:00"
+      "checkedAt": "2026-12-16T16:18:02.356561+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 157,
-      "checkedAt": "2026-12-16T14:13:16.665313+00:00"
+      "count": 158,
+      "checkedAt": "2026-12-16T16:18:02.356561+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
+    {
+      "pollster": "Ixè",
+      "date": "2026-12-16",
+      "dateType": "fieldwork",
+      "fieldworkStart": null,
+      "fieldworkEnd": "2026-12-16",
+      "fieldworkLabel": "16 Dec",
+      "sampleSize": 1000,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.spes.academy/2026/12/16/sondaggio-elezioni-fratelli-ditalia-cresce-e-campo-largo-avanti-boom-di-vanacci/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.1
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.8
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.9
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 8.2
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 7.4,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.4
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.8
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.0
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 2.3,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.1,
+          "basis": "wiki:iv"
+        }
+      ],
+      "id": "2915eb682b1a986332d5"
+    },
     {
       "pollster": "SWG",
       "date": "2026-12-14",
