@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-16T10:03:30.359372+00:00",
-  "checkedAt": "2026-12-16T10:03:30.359372+00:00",
+  "updatedAt": "2026-12-16T12:08:10.914921+00:00",
+  "checkedAt": "2026-12-16T12:08:10.914921+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-16T10:03:30.359372+00:00"
+      "checkedAt": "2026-12-16T12:08:10.914921+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T10:03:30.359372+00:00"
+      "checkedAt": "2026-12-16T12:08:10.914921+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 156,
-      "checkedAt": "2026-12-16T10:03:30.359372+00:00"
+      "count": 157,
+      "checkedAt": "2026-12-16T12:08:10.914921+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -117,6 +117,78 @@
         }
       ],
       "id": "f3e6805071abae7a6a6c"
+    },
+    {
+      "pollster": "Quorum",
+      "date": "2026-12-14",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-11",
+      "fieldworkEnd": "2026-12-14",
+      "fieldworkLabel": "11– 14 Dec",
+      "sampleSize": 808,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://tg24.sky.it/politica/2026/12/16/sondaggio-youtrend-partiti-misure-manovra-condono#02",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.9
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.8
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.9
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 8.0,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.8
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 6.7
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.5
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.5
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.2,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.7,
+          "basis": "wiki:iv"
+        }
+      ],
+      "id": "5b6e09b0b7f8cea8a340"
     },
     {
       "pollster": "Termometro Politico",
