@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-16T17:13:13.402803+00:00",
-  "checkedAt": "2026-12-16T17:13:13.402803+00:00",
+  "updatedAt": "2026-12-16T19:13:21.815203+00:00",
+  "checkedAt": "2026-12-16T19:13:21.815203+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 21,
-      "checkedAt": "2026-12-16T17:13:13.402803+00:00"
+      "checkedAt": "2026-12-16T19:13:21.815203+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-16T17:13:13.402803+00:00"
+      "checkedAt": "2026-12-16T19:13:21.815203+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
       "count": 158,
-      "checkedAt": "2026-12-16T17:13:13.402803+00:00"
+      "checkedAt": "2026-12-16T19:13:21.815203+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -261,6 +261,78 @@
         }
       ],
       "id": "5b6e09b0b7f8cea8a340"
+    },
+    {
+      "pollster": "Ixè",
+      "date": "2026-12-14",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-09",
+      "fieldworkEnd": "2026-12-14",
+      "fieldworkLabel": "9– 14 Dec",
+      "sampleSize": 800,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.istitutoixe.it/2026/12/16/intenzioni-di-voto-dicembre-2026/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.1
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.8
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.9
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 8.2
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 7.4,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.4
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.8
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.0
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 2.3,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.1,
+          "basis": "wiki:iv"
+        }
+      ],
+      "id": "d069a8f5f82d519ae48d"
     },
     {
       "pollster": "Termometro Politico",
