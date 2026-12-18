@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-18T09:28:00.469698+00:00",
-  "checkedAt": "2026-12-18T09:28:00.469698+00:00",
+  "updatedAt": "2026-12-18T11:41:27.173265+00:00",
+  "checkedAt": "2026-12-18T11:41:27.173265+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 20,
-      "checkedAt": "2026-12-18T09:28:00.469698+00:00"
+      "checkedAt": "2026-12-18T11:41:27.173265+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T09:28:00.469698+00:00"
+      "checkedAt": "2026-12-18T11:41:27.173265+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 159,
-      "checkedAt": "2026-12-18T09:28:00.469698+00:00"
+      "count": 160,
+      "checkedAt": "2026-12-18T11:41:27.173265+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -189,6 +189,98 @@
         }
       ],
       "id": "547e0dd16ae5d1ae1775"
+    },
+    {
+      "pollster": "Istituto Piepoli",
+      "date": "2026-12-15",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-15",
+      "fieldworkLabel": "14– 15 Dec",
+      "sampleSize": 500,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://uploads.disquscdn.com/images/178003f34d1c942b22cc39965c56d8d0ea9e99df1dc307286a3689d129cf6ea5.jpg?w=800&h=423",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 28.5
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.5
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.0
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 7.0
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.5
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.5
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 5.0
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 3.8,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.5,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.7
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.7
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 1.3
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.0
+        }
+      ],
+      "id": "65e456b50bcd885ba211"
     },
     {
       "pollster": "EMG",
