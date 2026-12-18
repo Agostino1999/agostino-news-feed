@@ -1,31 +1,113 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-18T11:41:27.173265+00:00",
-  "checkedAt": "2026-12-18T11:41:27.173265+00:00",
+  "updatedAt": "2026-12-18T12:43:15.865057+00:00",
+  "checkedAt": "2026-12-18T12:43:15.865057+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 20,
-      "checkedAt": "2026-12-18T11:41:27.173265+00:00"
+      "checkedAt": "2026-12-18T12:43:15.865057+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-18T11:41:27.173265+00:00"
+      "checkedAt": "2026-12-18T12:43:15.865057+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 160,
-      "checkedAt": "2026-12-18T11:41:27.173265+00:00"
+      "count": 162,
+      "checkedAt": "2026-12-18T12:43:15.865057+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
+    {
+      "pollster": "Termometro Politico",
+      "date": "2026-12-17",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-15",
+      "fieldworkEnd": "2026-12-17",
+      "fieldworkLabel": "15– 17 Dec",
+      "sampleSize": 4100,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.termometropolitico.it/1635702_sondaggi-politici-tp-18-12-2026.html",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 28.1
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.0
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.5
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 7.5,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 6.8
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 5.8
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.8
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.6
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.4,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.4
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.1
+        }
+      ],
+      "id": "8b3f15ba65c3677b0126"
+    },
     {
       "pollster": "Ixè",
       "date": "2026-12-16",
@@ -109,7 +191,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://uploads.disquscdn.com/images/4310f1c2be22a4682d76bd980022e77b4811de2f200c151f3ca4758bbbe2ec1a.jpg",
+        "url": "https://sondaggibidimedia.com/sondaggio-lab21-politiche-16-dicembre-2026/",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
@@ -691,6 +773,88 @@
         }
       ],
       "id": "aa87849176a3abda2ac6"
+    },
+    {
+      "pollster": "Sigma Piave",
+      "date": "2026-12-11",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-07",
+      "fieldworkEnd": "2026-12-11",
+      "fieldworkLabel": "7– 11 Dec",
+      "sampleSize": 800,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.fanpage.it/politica/sondaggi-politici-il-16-degli-elettori-pronto-a-votare-un-partito-guidato-da-di-battista-e-sostenuto-da-grillo/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 26.7
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 19.8
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 14.1
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.5
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.8
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 5.9
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 5.7,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.5
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 2.9,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.4,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.5
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.2
+        }
+      ],
+      "id": "0fd66dadfcfa9b6a2877"
     },
     {
       "pollster": "Istituto Piepoli",
