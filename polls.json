@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-19T09:18:03.294743+00:00",
-  "checkedAt": "2026-12-19T09:18:03.294743+00:00",
+  "updatedAt": "2026-12-19T11:22:52.580186+00:00",
+  "checkedAt": "2026-12-19T11:22:52.580186+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 20,
-      "checkedAt": "2026-12-19T09:18:03.294743+00:00"
+      "checkedAt": "2026-12-19T11:22:52.580186+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-19T09:18:03.294743+00:00"
+      "checkedAt": "2026-12-19T11:22:52.580186+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 161,
-      "checkedAt": "2026-12-19T09:18:03.294743+00:00"
+      "count": 162,
+      "checkedAt": "2026-12-19T11:22:52.580186+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -107,6 +107,93 @@
         }
       ],
       "id": "8b3f15ba65c3677b0126"
+    },
+    {
+      "pollster": "Ipsos",
+      "date": "2026-12-17",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-14",
+      "fieldworkEnd": "2026-12-17",
+      "fieldworkLabel": "14– 17 Dec",
+      "sampleSize": 1000,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.corriere.it/politica/26_dicembre_19/fdi-pd-m5s-lega-sondaggio-pagnoncelli-923f2e35-d900-4e49-9557-ee9edaaa1xlk.shtml?intcmp=AREA_G_AMP_nd_040226_corriere_ss_nd&refresh_ce-cp",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 26.7
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 18.8
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 15.4
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 7.8
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 6.6
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.2
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.0
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 4.2,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.7,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.1,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.7
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 0.9
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 0.9
+        }
+      ],
+      "id": "46ad74a5e2dbd0e68701"
     },
     {
       "pollster": "Ixè",
