@@ -1,31 +1,103 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-21T13:53:05.563967+00:00",
-  "checkedAt": "2026-12-21T13:53:05.563967+00:00",
+  "updatedAt": "2026-12-21T15:57:49.972806+00:00",
+  "checkedAt": "2026-12-21T15:57:49.972806+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 20,
-      "checkedAt": "2026-12-21T13:53:05.563967+00:00"
+      "checkedAt": "2026-12-21T15:57:49.972806+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-21T13:53:05.563967+00:00"
+      "checkedAt": "2026-12-21T15:57:49.972806+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 159,
-      "checkedAt": "2026-12-21T13:53:05.563967+00:00"
+      "count": 161,
+      "checkedAt": "2026-12-21T15:57:49.972806+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
+    {
+      "pollster": "Demopolis",
+      "date": "2026-12-18",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-17",
+      "fieldworkEnd": "2026-12-18",
+      "fieldworkLabel": "17– 18 Dec",
+      "sampleSize": 2000,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.pollingforecast.com/it/polls/1001859?lang=it",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 28.0
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.5
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 13.4
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 7.4,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.0
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.3
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.2
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 6.0
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.2,
+          "basis": "wiki:iv"
+        }
+      ],
+      "id": "fceef7e43e52325bb646"
+    },
     {
       "pollster": "Termometro Politico",
       "date": "2026-12-17",
@@ -194,6 +266,93 @@
         }
       ],
       "id": "46ad74a5e2dbd0e68701"
+    },
+    {
+      "pollster": "Izi",
+      "date": "2026-12-16",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-15",
+      "fieldworkEnd": "2026-12-16",
+      "fieldworkLabel": "15– 16 Dec",
+      "sampleSize": 1021,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.pollingforecast.com/it/polls/1001857?lang=it",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.8
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 19.2
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 14.9
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.8
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 6.7
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 5.7
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.6
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.9,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 3.3,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.5,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.5
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.1
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.0
+        }
+      ],
+      "id": "bacb543b12ee1a29355c"
     },
     {
       "pollster": "Ixè",
