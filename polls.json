@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-22T21:28:09.022122+00:00",
-  "checkedAt": "2026-12-22T21:28:09.022122+00:00",
+  "updatedAt": "2026-12-22T23:33:20.449915+00:00",
+  "checkedAt": "2026-12-22T23:33:20.449915+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 20,
-      "checkedAt": "2026-12-22T21:28:09.022122+00:00"
+      "checkedAt": "2026-12-22T23:33:20.449915+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-22T21:28:09.022122+00:00"
+      "checkedAt": "2026-12-22T23:33:20.449915+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
       "count": 159,
-      "checkedAt": "2026-12-22T21:28:09.022122+00:00"
+      "checkedAt": "2026-12-22T23:33:20.449915+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -129,7 +129,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://www.pollingforecast.com/it/polls/1001859?lang=it",
+        "url": "https://www.pollingforecast.com/it/polls/1001859",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
@@ -370,7 +370,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://www.pollingforecast.com/it/polls/1001857?lang=it",
+        "url": "https://www.pollingforecast.com/it/polls/1001857",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
@@ -621,7 +621,7 @@
       "publishedAt": null,
       "source": {
         "name": "Fonte originale, indicizzata da Wikipedia",
-        "url": "https://uploads.disquscdn.com/images/178003f34d1c942b22cc39965c56d8d0ea9e99df1dc307286a3689d129cf6ea5.jpg?w=800&h=423",
+        "url": "https://sondaggibidimedia.com/sondaggio-piepoli-politiche-16-dicembre-2026/",
         "kind": "index",
         "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
       },
