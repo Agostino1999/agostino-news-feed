@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-23T10:57:56.577296+00:00",
-  "checkedAt": "2026-12-23T10:57:56.577296+00:00",
+  "updatedAt": "2026-12-23T12:58:00.704091+00:00",
+  "checkedAt": "2026-12-23T12:58:00.704091+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 20,
-      "checkedAt": "2026-12-23T10:57:56.577296+00:00"
+      "checkedAt": "2026-12-23T12:58:00.704091+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-23T10:57:56.577296+00:00"
+      "checkedAt": "2026-12-23T12:58:00.704091+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 159,
-      "checkedAt": "2026-12-23T10:57:56.577296+00:00"
+      "count": 160,
+      "checkedAt": "2026-12-23T12:58:00.704091+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -117,6 +117,83 @@
         }
       ],
       "id": "f0951bcfe583a107d210"
+    },
+    {
+      "pollster": "Quorum",
+      "date": "2026-12-21",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-19",
+      "fieldworkEnd": "2026-12-21",
+      "fieldworkLabel": "19– 21 Dec",
+      "sampleSize": 1610,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://tg24.sky.it/politica/2026/12/23/sondaggio-youtrend-armi-ucraina-italiani#07",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.4
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 19.9
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 13.7
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 8.3,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.8
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 6.8
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.8
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.3
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.2,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.6,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 1.1
+        }
+      ],
+      "id": "e6c32b03da8f018b3735"
     },
     {
       "pollster": "Demopolis",
