@@ -1,31 +1,113 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2026-12-24T12:08:05.770135+00:00",
-  "checkedAt": "2026-12-24T12:08:05.770135+00:00",
+  "updatedAt": "2026-12-24T13:49:46.715640+00:00",
+  "checkedAt": "2026-12-24T13:49:46.715640+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 19,
-      "checkedAt": "2026-12-24T12:08:05.770135+00:00"
+      "checkedAt": "2026-12-24T13:49:46.715640+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2026-12-24T12:08:05.770135+00:00"
+      "checkedAt": "2026-12-24T13:49:46.715640+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 160,
-      "checkedAt": "2026-12-24T12:08:05.770135+00:00"
+      "count": 161,
+      "checkedAt": "2026-12-24T13:49:46.715640+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
   "polls": [
+    {
+      "pollster": "Termometro Politico",
+      "date": "2026-12-24",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-22",
+      "fieldworkEnd": "2026-12-24",
+      "fieldworkLabel": "22– 24 Dec",
+      "sampleSize": 3900,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.termometropolitico.it/90125_sondaggi-politici-tp-24-12-2026.html",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 27.8
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 20.0
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 12.4
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 7.8,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 7.0
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.1
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 5.5
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.4
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 3.0,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.3,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.5
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.2
+        }
+      ],
+      "id": "0835066d87ade38d5b5e"
+    },
     {
       "pollster": "SWG",
       "date": "2026-12-21",
