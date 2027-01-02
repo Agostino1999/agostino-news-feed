@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "success": true,
-  "updatedAt": "2027-01-02T17:42:50.753362+00:00",
-  "checkedAt": "2027-01-02T17:42:50.753362+00:00",
+  "updatedAt": "2027-01-02T19:25:15.705612+00:00",
+  "checkedAt": "2027-01-02T19:25:15.705612+00:00",
   "refreshHours": 2,
   "sources": [
     {
       "id": "registry_archive",
       "ok": true,
       "count": 16,
-      "checkedAt": "2027-01-02T17:42:50.753362+00:00"
+      "checkedAt": "2027-01-02T19:25:15.705612+00:00"
     },
     {
       "id": "swg",
       "ok": true,
       "count": 1,
-      "checkedAt": "2027-01-02T17:42:50.753362+00:00"
+      "checkedAt": "2027-01-02T19:25:15.705612+00:00"
     },
     {
       "id": "wikipedia",
       "ok": true,
-      "count": 156,
-      "checkedAt": "2027-01-02T17:42:50.753362+00:00"
+      "count": 157,
+      "checkedAt": "2027-01-02T19:25:15.705612+00:00"
     }
   ],
   "coverage": "Sondaggi nazionali pubblicati: SWG diretto, indice Wikipedia con fonti originali e archivio dei depositi del registro.",
@@ -107,6 +107,98 @@
         }
       ],
       "id": "acf07db10ebd760ce520"
+    },
+    {
+      "pollster": "Lab21",
+      "date": "2026-12-29",
+      "dateType": "fieldwork",
+      "fieldworkStart": "2026-12-23",
+      "fieldworkEnd": "2026-12-29",
+      "fieldworkLabel": "23– 29 Dec",
+      "sampleSize": 1021,
+      "publishedAt": null,
+      "source": {
+        "name": "Fonte originale, indicizzata da Wikipedia",
+        "url": "https://www.ilriformista.it/natale-incerto-indecisi-al-296-lopposizione-cala-ancora-544336/",
+        "kind": "index",
+        "indexUrl": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_Italian_general_election"
+      },
+      "results": [
+        {
+          "party": "fdi",
+          "name": "Fratelli d’Italia",
+          "value": 28.1
+        },
+        {
+          "party": "pd",
+          "name": "Partito Democratico",
+          "value": 19.4
+        },
+        {
+          "party": "m5s",
+          "name": "Movimento 5 Stelle",
+          "value": 13.1
+        },
+        {
+          "party": "fi",
+          "name": "Forza Italia",
+          "value": 6.6
+        },
+        {
+          "party": "fn",
+          "name": "Futuro Nazionale",
+          "value": 6.5
+        },
+        {
+          "party": "avs",
+          "name": "Alleanza Verdi e Sinistra",
+          "value": 6.0
+        },
+        {
+          "party": "lega",
+          "name": "Lega",
+          "value": 5.7
+        },
+        {
+          "party": "azione",
+          "name": "Azione",
+          "value": 4.4,
+          "basis": "wiki:azione"
+        },
+        {
+          "party": "altri",
+          "name": "Altri partiti",
+          "value": 2.9,
+          "basis": "wiki:altri"
+        },
+        {
+          "party": "iv",
+          "name": "Italia Viva / Casa Riformista",
+          "value": 2.5,
+          "basis": "wiki:iv"
+        },
+        {
+          "party": "scn",
+          "name": "Sud Chiama Nord",
+          "value": 1.5
+        },
+        {
+          "party": "pld",
+          "name": "Partito Liberaldemocratico",
+          "value": 1.2
+        },
+        {
+          "party": "nm",
+          "name": "Noi Moderati",
+          "value": 1.1
+        },
+        {
+          "party": "europa",
+          "name": "+Europa",
+          "value": 1.0
+        }
+      ],
+      "id": "0a7328bc5ddad0a334fe"
     },
     {
       "pollster": "Termometro Politico",
